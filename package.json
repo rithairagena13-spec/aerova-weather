@@ -1,4 +1,3 @@
-
 {
   "name": "aerova-weather",
   "version": "1.0.0",
@@ -6,12 +5,16 @@
   "type": "module",
   "main": "src/index.js",
   "bin": {
-  "aerova": "./src/index.js"
-},
-  "scripts": {
-    "start": "node src/index.js"
+    "aerova": "./src/index.js"
   },
-  "keywords": ["weather",  "cli",  "nodejs"],
+  "scripts": {
+    "start": "node init && node src/index.js"
+  },
+  "keywords": [
+    "weather",
+    "cli",
+    "nodejs"
+  ],
   "author": "Ritha ",
   "license": "MIT"
 }
